@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("https://picsum.photos/1920/1080?random");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background-color: #000000c0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: clamp(1.5rem, 1.3182rem + 0.9091vw, 2rem);
+    color: #e6da3a;
+    margin-bottom: clamp(1rem, 0.9091rem + 0.2841vw, 1.25rem);
+}
+
+p {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+button {
+    font-size: clamp(2.5rem, 2.0455rem + 2.2727vw, 3.75rem);
+    padding: 10px 20px;
+    margin: 30px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    background-color: #fff;
+    transition: opacity 0.3s ease-in-out;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#rock {
+    background-color: #ff8249;
+}
+
+#paper {
+    background-color: #85da82;
+}
+
+#scissors {
+    background-color: #62b1fc;
+}
+
+p {
+    font-size: clamp(1rem, 1.0455rem + 1.2727vw, 1.5rem);
+    margin-bottom: clamp(0.75rem, 0.6932rem + 0.2841vw, 0.9375rem);
+    color: #fffab6;
+}
+
+.your-score span{
+    color: #4cff46;
+}
+
+.machine-score span{
+    color: #ff3939;
+}
+
+#result {
+    font-size: clamp(1.5rem, 1.3182rem + 0.9091vw, 2rem);
+    margin-top: clamp(1rem, 0.9091rem + 0.2841vw, 1.25rem);
+}
+
+
+@media (max-width: 780px) {
+
+    .container {
+        padding: 10px;
+    }
+
+    button {
+        margin: 15px;
+    }
+}
